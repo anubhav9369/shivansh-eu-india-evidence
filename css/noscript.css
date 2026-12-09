@@ -1,0 +1,6 @@
+/* Without JavaScript every layer is shown in place, as a plain section. */
+dialog.layer{display:block;position:static;width:auto;height:auto;margin:32px auto 0;padding:0 var(--in);background:none;max-width:var(--sheet)}
+dialog.layer .lp{width:100%;max-height:none;box-shadow:none}
+dialog.layer .lp-scroll{overflow:visible}
+.lp-x,.tb-open,.inst-ctl,.stack-hint,.drawing .open-hint,.card .more{display:none}
+.drawing,.card,.pr,.stack{cursor:default}
